@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+body { margin:0; font-family: Inter, Arial, sans-serif; font-size: 10pt; color:#0f1b2d; line-height:1.5; }
+.page { display:grid; grid-template-columns: 68mm 1fr; height: 296mm; overflow:hidden; }
+.side { background:#0f1b2d; color:#d9dfe8; padding: 16mm 9mm; }
+.main { padding: 16mm 13mm 12mm; background:#fff; }
+.mark { width:20mm; height:20mm; border-radius:5mm; background:#b8862f; color:#0f1b2d; font: 700 20pt Fraunces, Georgia, serif; display:grid; place-items:center; margin-bottom:8mm; }
+h1 { font: 700 25pt Fraunces, Georgia, serif; margin:0; line-height:1.05; }
+.title { color:#2f6f73; font-weight:600; font-size:11.5pt; margin:2mm 0 7mm; }
+h2 { font: 600 8.5pt Inter, sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#b8862f; margin: 0 0 3mm; padding-bottom:1.5mm; border-bottom:1px solid #e6dfd2; }
+.side h2 { border-color: rgba(255,255,255,.15); }
+section { margin-bottom: 6.5mm; }
+.side ul { list-style:none; padding:0; margin:0; }
+.side li { margin-bottom: 1.6mm; }
+.side small { display:block; color:#c9b48a; font-size:7.5pt; text-transform:uppercase; letter-spacing:.1em; }
+.chips span { display:inline-block; border:1px solid rgba(255,255,255,.25); border-radius:10px; padding:.3mm 2.4mm; margin:0 1mm 1.4mm 0; font-size:8.5pt; }
+.job { margin-bottom: 4.5mm; }
+.job h3 { margin:0; font-size:10.5pt; }
+.job .meta { color:#2f6f73; font-weight:500; font-size:9pt; margin-bottom:1mm; }
+.job ul { margin: 0; padding-left: 4.5mm; }
+.job li { margin-bottom: .6mm; }
+.about { background:#f7f4ee; border-left:3px solid #b8862f; padding: 3mm 4mm; border-radius: 0 3mm 3mm 0; }
+@media screen {{ html {{ background:#efe9df; }} .page {{ width:210mm; margin: 0 auto; box-shadow: 0 10px 30px rgba(15,27,45,.12); }} }}
+</style><title>Resume | Christian Schultes</title></head><body><div class="page">
+<aside class="side">
+  <div class="mark">CS</div>
+  <section><h2>Contact</h2><ul>
+    <li><small>E-mail</small>contact@christianschultes.com</li>
+    <li><small>Website</small>csmucc.github.io/christian-schultes</li>
+    <li><small>X</small>x.com/YOUR_HANDLE</li>
+    <li><small>Location</small>Munich, Germany &middot; remote</li></ul></section>
+  <section><h2>Skills</h2><div class="chips"><span>Python</span><span>pandas &amp; NumPy</span><span>scikit-learn</span><span>Gradient boosting</span><span>Reinforcement learning</span><span>SQL &amp; SQLite</span><span>Backtesting</span><span>Portfolio construction</span><span>LLM agents &amp; MCP</span><span>Claude / Claude Code</span><span>AI governance</span><span>Transfer pricing</span><span>VAT &amp; indirect tax</span><span>Financial analysis (CFA)</span></div></section>
+  <section><h2>Certifications</h2><ul>
+    <li>CFA designation</li><li>DASCA Senior Data Scientist</li><li>Udacity Data Scientist Nanodegree</li><li>Stanford Online certificates (data science &amp; AI)</li></ul></section>
+  <section><h2>Languages</h2><ul><li>German &ndash; native</li><li>English &ndash; fluent</li></ul></section>
+</aside>
+<main class="main">
+  <h1>Christian Schultes</h1>
+  <div class="title">Data &amp; AI Consultant for Finance and Tax</div>
+  <section><h2>About me</h2><p class="about">Mathematician, CFA and tax professional (KPMG, Linde, BMW) turned data scientist. I build machine-learning models, backtested investment strategies and governed AI agents for finance and tax teams &ndash; someone who speaks both the controller&rsquo;s and the engineer&rsquo;s language.</p></section>
+  <section><h2>Experience</h2>
+    <div class="job"><h3>Freelance Data &amp; AI Consultant</h3><div class="meta">Self-employed &middot; Munich &middot; 2026 &ndash; today</div>
+      <ul><li>Machine-learning, backtesting and AI-agent projects for finance and tax use cases (see portfolio).</li>
+      <li>Built gradient-boosting, reinforcement-learning and multi-agent systems with documented governance.</li></ul></div>
+    <div class="job"><h3>Corporate Tax &ndash; Indirect Taxes</h3><div class="meta">BMW Group &middot; Munich &middot; [DATES]</div>
+      <ul><li>Group tax function with focus on VAT compliance and indirect taxes.</li>
+      <li>Touchpoints with transfer pricing, withholding tax and customs.</li></ul></div>
+    <div class="job"><h3>Tax &ndash; Plant-Engineering Projects</h3><div class="meta">Linde &middot; Munich &middot; [DATES]</div>
+      <ul><li>Tax review of plant-engineering contracts with volumes up to several hundred million euros.</li>
+      <li>Permanent-establishment profit allocation, construction withholding tax, double-tax treaties.</li></ul></div>
+    <div class="job"><h3>Tax Advisory</h3><div class="meta">KPMG &middot; Munich &middot; [DATES]</div>
+      <ul><li>Advisory and compliance work for corporate clients [PLACEHOLDER: add focus and achievements].</li></ul></div>
+  </section>
+  <section><h2>Education</h2>
+    <div class="job"><h3>MSc Business Informatics (Wirtschaftsinformatik)</h3><div class="meta">[UNIVERSITY] &middot; [YEAR]</div></div>
+    <div class="job"><h3>Mathematics &ndash; First State Examination (master&rsquo;s / diploma level)</h3><div class="meta">LMU Munich &middot; [YEAR]</div></div>
+    <div class="job"><h3>Udacity Nanodegree programs</h3><div class="meta">Udacity &middot; 2026</div>
+      <ul><li>AI Trading Strategies, AI Engineering with Claude, Digital Freelancer and related programs.</li></ul></div>
+  </section>
+</main></div></body></html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Christian Schultes</title>
+<meta name="description" content="Selected data science, quantitative finance and AI engineering projects by Christian Schultes.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Christian Schultes – Home">
+      <span class="brand-mark">CS</span>
+      <span class="brand-text"><span class="brand-name">Christian Schultes</span><span class="brand-sub">Finance · Tax · Data &amp; AI</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+        <li><a href="media.html">Media</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Portfolio</span>
+    <h1>Selected projects</h1>
+    <p class="lead">Quantitative finance models and AI systems I designed and built &ndash; each with its goal, my role, the tools I used and a link to the code.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter-btn active" data-filter="all">All projects</button>
+      <button class="filter-btn" data-filter="finance">Quant finance</button>
+      <button class="filter-btn" data-filter="ai">AI engineering</button>
+      <button class="filter-btn" data-filter="software">Software engineering</button>
+    </div>
+
+    <article class="project" data-cat="software" id="finance-manager">
+      <div class="project-visual"><img src="assets/img/projects/financemanager.svg" alt="Workflow diagram of Personal Finance Manager &ndash; Design Patterns in Python"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">Software engineering</span><span>Completed: November 2026</span></div>
+        <h3>Personal Finance Manager &ndash; Design Patterns in Python</h3>
+        <p>Build a small personal finance manager that tracks income and expenses, keeps one shared balance and alerts the user when the balance falls below a threshold &ndash; written as clean, testable object-oriented code.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project in the Udacity &ldquo;Design Patterns in Python&rdquo; course. Udacity provided a starter skeleton; I implemented the balance, transaction and adapter logic, the four design patterns and the complete unit-test suite.</dd>
+          <dt>How I did it</dt><dd>A Singleton keeps exactly one balance as the single source of truth. An Adapter converts external freelance-income records into the app&rsquo;s own transaction format, Observers print updates and raise low-balance alerts, and Strategies encapsulate how income and expenses change the balance. All modules are covered by unit tests and pass a PEP 8 check.</dd>
+          <dt>Deliverables</dt><dd>Python package with demo script, unit tests and README (see GitHub)</dd>
+          <dt>Skills</dt><dd>Object-oriented design, design patterns, test-driven development, clean code</dd>
+          <dt>Resources</dt><dd>Python 3 (standard library), unittest, pycodestyle/flake8, Git/GitHub</dd>
+          <dt>Project link</dt><dd><a href="https://github.com/csmucc/Design-Patterns-in-Python" target="_blank" rel="noopener">github.com/csmucc/Design-Patterns-in-Python</a></dd>
+          <dt>Completed</dt><dd>November 2026</dd>
+        </dl>
+        <div class="project-links"><a class="btn btn-outline" href="https://github.com/csmucc/Design-Patterns-in-Python" target="_blank" rel="noopener">View project on GitHub &rarr;</a></div>
+      </div>
+    </article>
+    <article class="project" data-cat="finance" id="momentum">
+      <div class="project-visual"><img src="assets/img/projects/momentum.svg" alt="Workflow diagram of Momentum Trading Program for the S&amp;P 500"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">Quant finance</span><span>Completed: December 2026</span></div>
+        <h3>Momentum Trading Program for the S&amp;P 500</h3>
+        <p>Build an end-to-end program that ranks S&amp;P 500 stocks by momentum signals and predicts which ones are likely to outperform, so that a portfolio can be rebalanced systematically instead of by gut feeling.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project. Udacity provided the starter repository and the price data; I designed and wrote the feature engineering, the model training and evaluation, the SQLite storage layer and the final report.</dd>
+          <dt>How I did it</dt><dd>Price histories are loaded into SQLite, transformed into momentum features over several look-back windows and fed into a gradient-boosting classifier. The model is validated on a strictly later time period to avoid look-ahead bias, and its picks are compared with a buy-and-hold benchmark.</dd>
+          <dt>Deliverables</dt><dd>Python program, SQLite database, Jupyter notebook with evaluation charts, README</dd>
+          <dt>Skills</dt><dd>Feature engineering, time-series validation, classification, performance evaluation</dd>
+          <dt>Resources</dt><dd>Python, pandas, scikit-learn (Gradient Boosting), SQLite, Jupyter, Git/GitHub</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>December 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+    <article class="project" data-cat="finance" id="rl">
+      <div class="project-visual"><img src="assets/img/projects/rl.svg" alt="Workflow diagram of Reinforcement-Learning Trading Agent"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">Quant finance</span><span>Completed: December 2026</span></div>
+        <h3>Reinforcement-Learning Trading Agent</h3>
+        <p>Train an agent that learns a buy / hold / sell policy directly from market data and test whether it can beat a passive strategy after transaction costs.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project based on the Udacity starter repository. I implemented the trading environment, the reward design, the Deep Q-Network agent and the evaluation.</dd>
+          <dt>How I did it</dt><dd>The market is modelled as an environment with states built from returns and technical indicators. A DQN agent with experience replay and a target network learns the policy on a training window and is then evaluated out of sample against buy-and-hold.</dd>
+          <dt>Deliverables</dt><dd>Python modules, training notebook, learning-curve and equity-curve charts, README</dd>
+          <dt>Skills</dt><dd>Reinforcement learning, reward design, model evaluation, experiment tracking</dd>
+          <dt>Resources</dt><dd>Python, NumPy, pandas, deep-learning framework, Matplotlib, Jupyter</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>December 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+    <article class="project" data-cat="finance" id="riskparity">
+      <div class="project-visual"><img src="assets/img/projects/riskparity.svg" alt="Workflow diagram of Risk-Parity Portfolio: Evaluation &amp; Backtest"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">Quant finance</span><span>Completed: December 2026</span></div>
+        <h3>Risk-Parity Portfolio: Evaluation &amp; Backtest</h3>
+        <p>Evaluate a dynamic risk-parity investment strategy and show, with a transparent backtest, how its risk-adjusted returns compare with a classic allocation.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project. I built the return calculations, the risk-parity weighting, the backtest loop and the performance analysis in the notebook.</dd>
+          <dt>How I did it</dt><dd>Asset weights are rebalanced so that each asset contributes equally to portfolio risk. The backtest reports cumulative returns, volatility, Sharpe ratio and maximum drawdown and compares them with the benchmark.</dd>
+          <dt>Deliverables</dt><dd>Jupyter notebook with charts and performance tables</dd>
+          <dt>Skills</dt><dd>Portfolio construction, risk measurement, backtesting, financial analysis (CFA)</dd>
+          <dt>Resources</dt><dd>Python, pandas, NumPy, Matplotlib, Jupyter</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>December 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+    <article class="project" data-cat="ai" id="pricescout">
+      <div class="project-visual"><img src="assets/img/projects/pricescout.svg" alt="Workflow diagram of PriceScout: Agentic Pricing Analyst"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">AI engineering</span><span>Completed: November 2026</span></div>
+        <h3>PriceScout: Agentic Pricing Analyst</h3>
+        <p>Give analysts an AI assistant that collects competitor prices, stores them in a structured way and answers pricing questions in plain language.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project in the Udacity &ldquo;AI Engineering with Claude&rdquo; program. I built the MCP client, the scraper, the SQLite data model and the agent workflow.</dd>
+          <dt>How I did it</dt><dd>A scraper collects product prices into SQLite. Claude is connected through the Model Context Protocol (MCP) and uses tools to query the database, so its answers are grounded in stored data instead of guesses.</dd>
+          <dt>Deliverables</dt><dd>Python application, MCP client and tools, SQLite database, command-line demo, README</dd>
+          <dt>Skills</dt><dd>Agent design, tool use, web scraping, data modelling</dd>
+          <dt>Resources</dt><dd>Python, Claude API, Model Context Protocol, SQLite, Git/GitHub</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>November 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+    <article class="project" data-cat="ai" id="codereview">
+      <div class="project-visual"><img src="assets/img/projects/codereview.svg" alt="Workflow diagram of Enterprise Multi-Agent Code Review Orchestrator"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">AI engineering</span><span>Completed: December 2026</span></div>
+        <h3>Enterprise Multi-Agent Code Review Orchestrator</h3>
+        <p>Speed up code reviews by letting specialised AI agents check security, quality and style in parallel and combine their findings into one prioritised report.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project in the Udacity &ldquo;AI Engineering with Claude&rdquo; program. I designed the orchestrator, the specialist agents and the aggregation of their findings.</dd>
+          <dt>How I did it</dt><dd>An orchestrator splits each review into tasks for specialist agents. Their structured findings are merged, de-duplicated and ranked by severity, so that a human reviewer only has to check the important points.</dd>
+          <dt>Deliverables</dt><dd>Python orchestrator, agent definitions, sample review reports, README</dd>
+          <dt>Skills</dt><dd>Multi-agent orchestration, prompt engineering, structured outputs, evaluation</dd>
+          <dt>Resources</dt><dd>Python, Claude API, Claude Code, Git/GitHub</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>December 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+    <article class="project" data-cat="ai" id="fraud">
+      <div class="project-visual"><img src="assets/img/projects/fraud.svg" alt="Workflow diagram of Real-Time Financial Fraud Detection: Solution Design"></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="pill">AI engineering</span><span>Completed: November 2026</span></div>
+        <h3>Real-Time Financial Fraud Detection: Solution Design</h3>
+        <p>Design a scalable architecture that scores card transactions for fraud in real time while staying auditable for compliance teams.</p>
+        <dl>
+          <dt>My contribution</dt><dd>Individual project in the Udacity &ldquo;Software Architecture Patterns&rdquo; course. I wrote the complete solution design, from requirements to architecture diagrams and trade-off analysis.</dd>
+          <dt>How I did it</dt><dd>An event-driven architecture streams transactions to a scoring service, keeps features in a low-latency store and logs every decision for audit. Each pattern choice is justified against latency, scalability and compliance requirements.</dd>
+          <dt>Deliverables</dt><dd>Solution design document (PDF) with architecture diagrams</dd>
+          <dt>Skills</dt><dd>Software architecture, event-driven design, requirements analysis, compliance thinking</dd>
+          <dt>Resources</dt><dd>Architecture diagrams, design-pattern catalogue, PDF report</dd>
+          <dt>Project link</dt><dd>Available on request</dd>
+          <dt>Completed</dt><dd>November 2026</dd>
+        </dl>
+        <p class="form-note">Project link: Udacity Nanodegree project &ndash; code and report available on request.</p>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <h4>Christian Schultes</h4>
+        <p class="footer-tagline">Data science and AI solutions for finance and tax teams – built by someone who has worked inside them.</p>
+      </div>
+      <div>
+        <h4>Find me online</h4>
+        <ul class="social-links">
+          <li><a href="https://x.com/YOUR_HANDLE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></li>
+          <li><a href="https://www.upwork.com/freelancers/~christianschultes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.56 13.6c-1.04 0-2.02-.44-2.9-1.16l.21-1.02.01-.04c.19-1.08.8-2.9 2.68-2.9a2.56 2.56 0 0 1 0 5.12zm0-7.72c-2.4 0-4.26 1.56-5.02 4.13-1.16-1.74-2.04-3.83-2.55-5.6H8.4v6.74a2.37 2.37 0 0 1-4.74 0V4.41H1.07v6.74a4.96 4.96 0 0 0 9.92 0v-1.13c.47.98 1.05 1.97 1.75 2.85l-1.48 6.96h2.62l1.07-5.05c.94.6 2.02.98 3.6.98a5.17 5.17 0 0 0 0-10.34z"/></svg><span>Upwork</span></a></li>
+          <li><a href="https://github.com/csmucc" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg><span>GitHub</span></a></li>
+          <li><a href="mailto:contact@christianschultes.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>E-mail</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Christian Schultes. All rights reserved.</span>
+      <span><a href="contact.html">Start a project &rarr;</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
